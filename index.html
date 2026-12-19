@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cybersecurity Awareness Quiz</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+
+    <!-- Start screen -->
+    <section id="start" class="screen">
+      <h1>Can you spot the phish?</h1>
+      <p class="lead">10 quick questions on passwords, phishing, Wi-Fi and safe browsing. You get instant feedback after every answer.</p>
+      <p class="best" id="bestScore"></p>
+      <button class="btn primary" id="startBtn">Start quiz</button>
+    </section>
+
+    <!-- Quiz screen -->
+    <section id="quiz" class="screen hidden">
+      <div class="topbar">
+        <span id="counter">Question 1 of 10</span>
+        <span id="liveScore">Score: 0</span>
+      </div>
+      <div class="progress" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+        <div class="bar" id="bar"></div>
+      </div>
+
+      <h2 id="question"></h2>
+      <div id="options" class="options"></div>
+
+      <div id="feedback" class="feedback hidden" aria-live="polite">
+        <strong id="verdict"></strong>
+        <p id="explain"></p>
+      </div>
+
+      <button class="btn primary hidden" id="nextBtn">Next question</button>
+    </section>
+
+    <!-- Result screen -->
+    <section id="result" class="screen hidden">
+      <p class="big-score"><span id="finalScore">0</span><small>/10</small></p>
+      <h2 id="rating"></h2>
+      <p class="lead" id="ratingText"></p>
+      <p class="best" id="bestScoreEnd"></p>
+      <button class="btn primary" id="restartBtn">Try again</button>
+    </section>
+
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
